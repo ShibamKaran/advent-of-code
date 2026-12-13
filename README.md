@@ -8,6 +8,7 @@ My Python solutions to [Advent of Code](https://adventofcode.com), 2015-2016.
 |------|--------|
 | 2015 | Days 1-21 and 23 complete (both parts), Day 25 part 1 |
 | 2016 | Days 1-9 complete (both parts) |
+| 2026 | Days 1-3 complete (both parts) |
 
 More coming as I solve them.
 
