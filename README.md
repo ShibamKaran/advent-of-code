@@ -8,7 +8,7 @@ My Python solutions to [Advent of Code](https://adventofcode.com), 2015-2016.
 |------|--------|
 | 2015 | Days 1-21 and 23 complete (both parts), Day 25 part 1 |
 | 2016 | Days 1-9 complete (both parts) |
-| 2026 | Days 1-3 complete (both parts) |
+| 2026 | Days 1-3 and 5,7 complete (both parts) |
 
 More coming as I solve them.
 
@@ -47,6 +47,7 @@ A few days work differently:
 - **2015 Day 21:** put your boss stats in a file named `boss_stat`, in the same three-line format as the puzzle ("Hit Points: ...", "Damage: ...", "Armor: ...").
 - **2015 Day 11 part 2:** asks for your part 1 answer when you run it.
 - **Days where the input is a short string or number** (2015 Days 10, 11 part 1, 20, 25; 2016 Day 5): put it in `test` as plain text.
+- **2026 Day 17 part 2:** need to install z3, cmd - (pip install z3-solver)
 
 ## Note
 
